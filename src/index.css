@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sora", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes earth-ember-rise {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(-90px) translateX(14px) scale(0.35);
+    opacity: 0;
+  }
+}
+
+@keyframes earth-water-flow {
+  0% {
+    stroke-dashoffset: 64;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes earth-wave-drift {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes earth-tectonic-pulse {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes earth-tectonic-pulse-rev {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-4px);
+  }
+}
+
+@keyframes earth-gentle-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-ember-rise {
+  animation: earth-ember-rise 3.6s ease-out infinite;
+}
+
+.animate-water-flow {
+  animation: earth-water-flow 3.2s linear infinite;
+}
+
+.animate-wave-drift {
+  animation: earth-wave-drift 18s linear infinite;
+}
+
+.animate-tectonic-left {
+  animation: earth-tectonic-pulse 4.5s ease-in-out infinite;
+}
+
+.animate-tectonic-right {
+  animation: earth-tectonic-pulse-rev 4.5s ease-in-out infinite;
+}
+
+.animate-gentle-float {
+  animation: earth-gentle-float 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ember-rise,
+  .animate-water-flow,
+  .animate-wave-drift,
+  .animate-tectonic-left,
+  .animate-tectonic-right,
+  .animate-gentle-float {
+    animation: none;
+  }
+}

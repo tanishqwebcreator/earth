@@ -1,0 +1,6 @@
+{
+  "name": "Our Amazing Planet Earth",
+  "description": "A cinematic interactive 3D educational presentation exploring Planet Earth for Class 5 students, featuring a persistent animated WebGL globe, geographically accurate maps, and smooth flight transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
